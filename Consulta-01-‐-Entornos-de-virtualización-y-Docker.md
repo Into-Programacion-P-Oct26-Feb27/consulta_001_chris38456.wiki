@@ -13,10 +13,10 @@ Docker se utiliza principalmente para simplificar el desarrollo, despliegue y ge
 
 ### Referencias:
 
-Susnjara, S., & Smalley, I. (2025, agosto 20). ¿Qué es la virtualización? Ibm.com. https://www.ibm.com/mx-es/think/topics/virtualization
+¿Qué es la virtualización? Ibm.com. https://www.ibm.com/mx-es/think/topics/virtualization
 
-Susnjara, S., & Smalley, I. (2025, febrero 24). ¿Qué es Docker? Ibm.com. https://www.ibm.com/mx-es/think/topics/docker
+¿Qué es Docker? Ibm.com. https://www.ibm.com/mx-es/think/topics/docker
 
-Ramisarijaona, A. (2026, febrero 20). Docker: ¿qué es y cómo se usa? Liora. https://liora.io/es/docker-todo-que-saber
+Docker: ¿qué es y cómo se usa? Liora. https://liora.io/es/docker-todo-que-saber
 
-¿Para que sirve Docker y como funcionan sus contenedores? (s. f.). Arsys. Recuperado el 17 de octubre de 2026, de https://www.arsys.es/blog/como-funcionan-contenedores-docker
+¿Para qué sirve Docker y cómo funcionan sus contenedores? https://www.arsys.es/blog/como-funcionan-contenedores-docker
